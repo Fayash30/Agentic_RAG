@@ -13,3 +13,6 @@ chromadb
 langchain-groq
 langchain-google-genai
 docx2txt
+langsmith
+google-genai
+openai
